@@ -1,0 +1,9 @@
+{
+  "name": "Four Square Interiors",
+  "description": "Premium end-to-end interior design and smart space solutions with AI-driven visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
